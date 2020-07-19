@@ -3,7 +3,7 @@ Welcome to the BlockchainSupportProject wiki!
 # DApp 기능 설명
 ## 1. 공통
 ### 1-1. 비밀번호 변경
-
+![](./img/캡처1)
 로그인 후 [ 내 정보 보기 > 비밀번호 변경을 위한 본인 확인 >  새 비밀번호 입력] 하여 비밀번호 변경을 완료한다.
 
 ## 2. 후원자
